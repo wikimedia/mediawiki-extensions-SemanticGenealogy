@@ -1,9 +1,30 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"semanticgenealogy-desc": "نسب نامہ درخت ݙیکھݨ تے GEDCOM فائلاں درآمد/برآمد کرݨ دی صلاحیت ݙیندی ہے",
+	"semanticgenealogy-gedcomexport-desc": "GEDCOM برآمد",
+	"semanticgenealogy-specialfamilytree-title": "خاندانی درخت بݨاؤ",
+	"semanticgenealogy-specialfamilytree-button-submit": "بݨاؤ",
+	"semanticgenealogy-specialfamilytree-type-ancestors": "وݙکے",
+	"semanticgenealogy-specialfamilytree-type-descendant": "اولاد",
+	"semanticgenealogy-specialfamilytree-type-link": "لنک",
 	"semanticgenealogy-specialfamilytree-decorator-simple": "سادہ",
-	"semanticgenealogy-specialfamilytree-displayname-fullname": "پورا ناں"
+	"semanticgenealogy-specialfamilytree-decorator-box": "ڈبے",
+	"semanticgenealogy-specialfamilytree-displayname-fullname": "پورا ناں",
+	"semanticgenealogy-specialfamilytree-displayname-pagename": "صفحہ ناں",
+	"semanticgenealogy-specialfamilytree-label-page": "بنیادی بندہ",
+	"semanticgenealogy-specialfamilytree-label-page2": "ٻیا بندہ",
+	"semanticgenealogy-specialfamilytree-label-type": "قسم",
+	"semanticgenealogy-specialfamilytree-label-decorator": "انداز",
+	"semanticgenealogy-specialfamilytree-label-displayname": "ݙکھاوݨ آلا ناں",
+	"semanticgenealogy-specialfamilytree-label-gen": "نسل دا عدد",
+	"semanticgenealogy-specialfamilytree-label-insert-code": "ایہ درخت صفحے اِچ شامل کرݨ کیتے، ہیٹھ ݙتا وکی کوڈ شامل کرو:",
+	"semanticgenealogy-specialfamilytree-error-nosecondpagename": "تہاکوں \"{{int:semanticgenealogy-specialfamilytree-label-page2}}\" خانے وچ بندے دے صفحے دا ناں ݙیوݨا پوسی۔",
+	"semanticgenealogy-specialfamilytree-error-nolinkfound": "[[$1]] تے [[$2]] دے وچ کوئی لنک کائنی ملیا۔",
+	"semanticgenealogy-specialfamilytree-error-unknowntype": "$1 قسم نامعلوم ہے۔",
+	"specialpages-group-genealogy": "نسب نامہ"
 }
